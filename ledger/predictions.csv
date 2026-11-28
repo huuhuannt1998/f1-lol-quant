@@ -1369,3 +1369,10 @@ logged_at,sport,event_id,event_name,event_start,stage,selection,selection_id,p_m
 2026-11-28T10:24:24Z,f1,2026-22,2026 Qatar Grand Prix,2026-11-29T16:00:00Z,pre_quali,Max Verstappen,max_verstappen,0.3196,clogit-v0.1,KXF1RACE-QATA26-VER,0.21,0.23,0.22,57230.84
 2026-11-28T10:24:24Z,f1,2026-22,2026 Qatar Grand Prix,2026-11-29T16:00:00Z,pre_quali,Andrea Kimi Antonelli,antonelli,0.2367,clogit-v0.1,KXF1RACE-QATA26-ANT,0.44,0.46,0.45,29168.17
 2026-11-28T10:24:24Z,f1,2026-22,2026 Qatar Grand Prix,2026-11-29T16:00:00Z,pre_quali,Lewis Hamilton,hamilton,0.0503,clogit-v0.1,KXF1RACE-QATA26-HAM,0.01,0.02,0.015,13841.98
+2026-11-28T18:55:51Z,f1,2026-22,2026 Qatar Grand Prix,2026-11-29T16:00:00Z,pre_quali,Max Verstappen,max_verstappen,0.3196,clogit-v0.1,KXF1RACE-QATA26-VER,0.11,0.15,0.13,79312.26
+2026-11-28T18:55:51Z,f1,2026-22,2026 Qatar Grand Prix,2026-11-29T16:00:00Z,pre_quali,Andrea Kimi Antonelli,antonelli,0.2367,clogit-v0.1,KXF1RACE-QATA26-ANT,0.38,0.44,0.41000000000000003,37799.93
+2026-11-28T18:55:51Z,f1,2026-22,2026 Qatar Grand Prix,2026-11-29T16:00:00Z,pre_quali,Lando Norris,norris,0.1609,clogit-v0.1,KXF1RACE-QATA26-NOR,0.06,0.08,0.07,30786.62
+2026-11-28T18:55:51Z,f1,2026-22,2026 Qatar Grand Prix,2026-11-29T16:00:00Z,pre_quali,George Russell,russell,0.09,clogit-v0.1,KXF1RACE-QATA26-RUS,0.31,0.37,0.33999999999999997,31750.76
+2026-11-28T18:55:51Z,f1,2026-22,2026 Qatar Grand Prix,2026-11-29T16:00:00Z,pre_quali,Isack Hadjar,hadjar,0.0332,clogit-v0.1,KXF1RACE-QATA26-HAD,0.02,0.04,0.03,16460.07
+2026-11-28T18:55:51Z,f1,2026-22,2026 Qatar Grand Prix,2026-11-29T16:00:00Z,pre_quali,Oscar Piastri,piastri,0.0232,clogit-v0.1,KXF1RACE-QATA26-PIA,0.04,0.05,0.045,31027.66
+2026-11-28T18:55:51Z,f1,2026-22,2026 Qatar Grand Prix,2026-11-29T16:00:00Z,pre_quali,Rafael Camara,rafael_camara,0.0001,clogit-v0.1,KXF1RACE-QATA26-CAM,0.0,0.01,0.01,49.0
