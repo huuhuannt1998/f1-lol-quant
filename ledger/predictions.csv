@@ -1456,3 +1456,8 @@ logged_at,sport,event_id,event_name,event_start,stage,selection,selection_id,p_m
 2026-12-03T11:32:36Z,f1,2026-23,2026 Abu Dhabi Grand Prix,2026-12-06T13:00:00Z,pre_quali,Charles Leclerc,leclerc,0.0538,clogit-v0.1,KXF1RACE-ABUD26-LEC,0.02,0.03,0.025,7799.52
 2026-12-03T11:32:36Z,f1,2026-23,2026 Abu Dhabi Grand Prix,2026-12-06T13:00:00Z,pre_quali,Lewis Hamilton,hamilton,0.0369,clogit-v0.1,KXF1RACE-ABUD26-HAM,0.02,0.03,0.025,1554.33
 2026-12-03T11:32:36Z,f1,2026-23,2026 Abu Dhabi Grand Prix,2026-12-06T13:00:00Z,pre_quali,Isack Hadjar,hadjar,0.029,clogit-v0.1,KXF1RACE-ABUD26-HAD,0.0,0.01,0.01,1653.4
+2026-12-04T07:54:56Z,f1,2026-23,2026 Abu Dhabi Grand Prix,2026-12-06T13:00:00Z,pre_quali,Andrea Kimi Antonelli,antonelli,0.3405,clogit-v0.1,KXF1RACE-ABUD26-ANT,0.36,0.37,0.365,14880.68
+2026-12-04T07:54:56Z,f1,2026-23,2026 Abu Dhabi Grand Prix,2026-12-06T13:00:00Z,pre_quali,Max Verstappen,max_verstappen,0.234,clogit-v0.1,KXF1RACE-ABUD26-VER,0.32,0.34,0.33,14528.91
+2026-12-04T07:54:56Z,f1,2026-23,2026 Abu Dhabi Grand Prix,2026-12-06T13:00:00Z,pre_quali,Lando Norris,norris,0.1411,clogit-v0.1,KXF1RACE-ABUD26-NOR,0.06,0.09,0.075,14948.4
+2026-12-04T07:54:56Z,f1,2026-23,2026 Abu Dhabi Grand Prix,2026-12-06T13:00:00Z,pre_quali,Charles Leclerc,leclerc,0.0538,clogit-v0.1,KXF1RACE-ABUD26-LEC,0.02,0.05,0.035,11045.18
+2026-12-04T07:54:56Z,f1,2026-23,2026 Abu Dhabi Grand Prix,2026-12-06T13:00:00Z,pre_quali,Lewis Hamilton,hamilton,0.0369,clogit-v0.1,KXF1RACE-ABUD26-HAM,0.02,0.05,0.035,10094.09
