@@ -1486,3 +1486,25 @@ logged_at,sport,event_id,event_name,event_start,stage,selection,selection_id,p_m
 2026-12-05T17:13:03Z,f1,2026-23,2026 Abu Dhabi Grand Prix,2026-12-06T13:00:00Z,pre_quali,George Russell,russell,0.1232,clogit-v0.1,KXF1RACE-ABUD26-RUS,0.08,0.09,0.08499999999999999,43188.68
 2026-12-05T17:13:03Z,f1,2026-23,2026 Abu Dhabi Grand Prix,2026-12-06T13:00:00Z,pre_quali,Lewis Hamilton,hamilton,0.0369,clogit-v0.1,KXF1RACE-ABUD26-HAM,0.01,0.02,0.015,27204.13
 2026-12-05T17:13:03Z,f1,2026-23,2026 Abu Dhabi Grand Prix,2026-12-06T13:00:00Z,pre_quali,Isack Hadjar,hadjar,0.029,clogit-v0.1,KXF1RACE-ABUD26-HAD,0.23,0.24,0.235,32396.19
+2026-12-05T23:15:51Z,f1,2026-23,2026 Abu Dhabi Grand Prix,2026-12-06T13:00:00Z,post_quali,Isack Hadjar,hadjar,0.6198,baseline-v0.1,KXF1RACE-ABUD26-HAD,0.23,0.24,0.235,53713.85
+2026-12-05T23:15:51Z,f1,2026-23,2026 Abu Dhabi Grand Prix,2026-12-06T13:00:00Z,post_quali,Andrea Kimi Antonelli,antonelli,0.1568,baseline-v0.1,KXF1RACE-ABUD26-ANT,0.3,0.32,0.31,120382.45
+2026-12-05T23:15:51Z,f1,2026-23,2026 Abu Dhabi Grand Prix,2026-12-06T13:00:00Z,post_quali,George Russell,russell,0.0702,baseline-v0.1,KXF1RACE-ABUD26-RUS,0.08,0.09,0.08499999999999999,49633.55
+2026-12-05T23:15:51Z,f1,2026-23,2026 Abu Dhabi Grand Prix,2026-12-06T13:00:00Z,post_quali,Max Verstappen,max_verstappen,0.0397,baseline-v0.1,KXF1RACE-ABUD26-VER,0.29,0.3,0.295,62395.56
+2026-12-05T23:15:51Z,f1,2026-23,2026 Abu Dhabi Grand Prix,2026-12-06T13:00:00Z,post_quali,Oscar Piastri,piastri,0.0255,baseline-v0.1,KXF1RACE-ABUD26-PIA,0.04,0.05,0.045,24160.28
+2026-12-05T23:15:51Z,f1,2026-23,2026 Abu Dhabi Grand Prix,2026-12-06T13:00:00Z,post_quali,Lewis Hamilton,hamilton,0.0177,baseline-v0.1,KXF1RACE-ABUD26-HAM,0.01,0.02,0.015,34696.74
+2026-12-05T23:15:51Z,f1,2026-23,2026 Abu Dhabi Grand Prix,2026-12-06T13:00:00Z,post_quali,Lando Norris,norris,0.0131,baseline-v0.1,KXF1RACE-ABUD26-NOR,0.02,0.03,0.025,47040.28
+2026-12-05T23:15:51Z,f1,2026-23,2026 Abu Dhabi Grand Prix,2026-12-06T13:00:00Z,post_quali,Charles Leclerc,leclerc,0.01,baseline-v0.1,KXF1RACE-ABUD26-LEC,0.01,0.02,0.015,22237.34
+2026-12-05T23:15:51Z,f1,2026-23,2026 Abu Dhabi Grand Prix,2026-12-06T13:00:00Z,post_quali,Arvid Lindblad,arvid_lindblad,0.0079,baseline-v0.1,KXF1RACE-ABUD26-LIN,0.0,0.01,0.01,112.77
+2026-12-05T23:15:51Z,f1,2026-23,2026 Abu Dhabi Grand Prix,2026-12-06T13:00:00Z,post_quali,Liam Lawson,lawson,0.0064,baseline-v0.1,KXF1RACE-ABUD26-LAW,0.0,0.01,0.01,140.4
+2026-12-05T23:15:51Z,f1,2026-23,2026 Abu Dhabi Grand Prix,2026-12-06T13:00:00Z,post_quali,Pierre Gasly,gasly,0.0053,baseline-v0.1,KXF1RACE-ABUD26-GAS,0.0,0.01,0.01,296.23
+2026-12-05T23:15:51Z,f1,2026-23,2026 Abu Dhabi Grand Prix,2026-12-06T13:00:00Z,post_quali,Nico Hülkenberg,hulkenberg,0.0045,baseline-v0.1,KXF1RACE-ABUD26-HUL,0.0,0.01,0.01,99.71
+2026-12-05T23:15:51Z,f1,2026-23,2026 Abu Dhabi Grand Prix,2026-12-06T13:00:00Z,post_quali,Franco Colapinto,colapinto,0.0038,baseline-v0.1,KXF1RACE-ABUD26-COL,0.0,0.01,0.01,65.85
+2026-12-05T23:15:51Z,f1,2026-23,2026 Abu Dhabi Grand Prix,2026-12-06T13:00:00Z,post_quali,Oliver Bearman,bearman,0.0033,baseline-v0.1,KXF1RACE-ABUD26-BEA,0.0,0.01,0.01,255.21
+2026-12-05T23:15:51Z,f1,2026-23,2026 Abu Dhabi Grand Prix,2026-12-06T13:00:00Z,post_quali,Carlos Sainz,sainz,0.0029,baseline-v0.1,KXF1RACE-ABUD26-SAI,0.0,0.01,0.01,15.34
+2026-12-05T23:15:51Z,f1,2026-23,2026 Abu Dhabi Grand Prix,2026-12-06T13:00:00Z,post_quali,Gabriel Bortoleto,bortoleto,0.0025,baseline-v0.1,KXF1RACE-ABUD26-BOR,0.0,0.01,0.01,113.35
+2026-12-05T23:15:51Z,f1,2026-23,2026 Abu Dhabi Grand Prix,2026-12-06T13:00:00Z,post_quali,Alexander Albon,albon,0.0023,baseline-v0.1,KXF1RACE-ABUD26-ALB,0.0,0.01,0.01,127.27
+2026-12-05T23:15:51Z,f1,2026-23,2026 Abu Dhabi Grand Prix,2026-12-06T13:00:00Z,post_quali,Rafael Camara,rafael_camara,0.002,baseline-v0.1,KXF1RACE-ABUD26-CAM,0.0,0.01,0.01,99.66
+2026-12-05T23:15:51Z,f1,2026-23,2026 Abu Dhabi Grand Prix,2026-12-06T13:00:00Z,post_quali,Fernando Alonso,alonso,0.0018,baseline-v0.1,KXF1RACE-ABUD26-ALO,0.0,0.01,0.01,104.02
+2026-12-05T23:15:51Z,f1,2026-23,2026 Abu Dhabi Grand Prix,2026-12-06T13:00:00Z,post_quali,Lance Stroll,stroll,0.0016,baseline-v0.1,KXF1RACE-ABUD26-STR,0.0,0.01,0.01,45.13
+2026-12-05T23:15:51Z,f1,2026-23,2026 Abu Dhabi Grand Prix,2026-12-06T13:00:00Z,post_quali,Valtteri Bottas,bottas,0.0015,baseline-v0.1,KXF1RACE-ABUD26-BOT,0.0,0.01,0.01,2836.82
+2026-12-05T23:15:51Z,f1,2026-23,2026 Abu Dhabi Grand Prix,2026-12-06T13:00:00Z,post_quali,Sergio Pérez,perez,0.0013,baseline-v0.1,KXF1RACE-ABUD26-PER,0.0,0.01,0.01,6.45
