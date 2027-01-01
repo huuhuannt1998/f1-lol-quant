@@ -1514,3 +1514,5 @@ logged_at,sport,event_id,event_name,event_start,stage,selection,selection_id,p_m
 2026-12-06T03:58:39Z,f1,2026-23,2026 Abu Dhabi Grand Prix,2026-12-06T13:00:00Z,post_quali,Max Verstappen,max_verstappen,0.0397,baseline-v0.1,KXF1RACE-ABUD26-VER,0.28,0.29,0.28500000000000003,71536.53
 2027-01-01T16:43:22Z,lol,117682466380217492,Team Vitality vs GIANTX (LEC),2027-01-15T16:00:00Z,pre_match,Team Vitality,team vitality,0.6175,gbm-v0.1,,,,,
 2027-01-01T16:43:22Z,lol,117682466380217492,Team Vitality vs GIANTX (LEC),2027-01-15T16:00:00Z,pre_match,GIANTX,giantx,0.3825,gbm-v0.1,,,,,
+2027-01-01T22:44:37Z,lol,117682466380217580,Movistar KOI vs Karmine Corp (LEC),2027-01-15T18:15:00Z,pre_match,Movistar KOI,movistar koi,0.1555,gbm-v0.1,,,,,
+2027-01-01T22:44:37Z,lol,117682466380217580,Movistar KOI vs Karmine Corp (LEC),2027-01-15T18:15:00Z,pre_match,Karmine Corp,karmine corp,0.8445,gbm-v0.1,,,,,
