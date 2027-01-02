@@ -1518,3 +1518,5 @@ logged_at,sport,event_id,event_name,event_start,stage,selection,selection_id,p_m
 2027-01-01T22:44:37Z,lol,117682466380217580,Movistar KOI vs Karmine Corp (LEC),2027-01-15T18:15:00Z,pre_match,Karmine Corp,karmine corp,0.8445,gbm-v0.1,,,,,
 2027-01-02T03:28:12Z,lol,117682466380217492,Team Vitality vs GIANTX (LEC),2027-01-15T16:00:00Z,pre_match,Team Vitality,team vitality,0.5956,gbm-v0.1,,,,,
 2027-01-02T03:28:12Z,lol,117682466380217492,Team Vitality vs GIANTX (LEC),2027-01-15T16:00:00Z,pre_match,GIANTX,giantx,0.4044,gbm-v0.1,,,,,
+2027-01-02T11:27:57Z,lol,117682466380217492,Team Vitality vs GIANTX (LEC),2027-01-15T16:00:00Z,pre_match,Team Vitality,team vitality,0.6151,gbm-v0.1,,,,,
+2027-01-02T11:27:57Z,lol,117682466380217492,Team Vitality vs GIANTX (LEC),2027-01-15T16:00:00Z,pre_match,GIANTX,giantx,0.3849,gbm-v0.1,,,,,
